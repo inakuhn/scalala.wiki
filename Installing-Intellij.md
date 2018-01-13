@@ -1,3 +1,6 @@
+# First of all install Intellij Scala Plugin
+[LINK](https://www.jetbrains.com/help/idea/discover-intellij-idea-for-scala.html)
+
 # Installing project Intellij
 
 1. Clone git project 
