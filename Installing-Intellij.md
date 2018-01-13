@@ -1,4 +1,4 @@
-# installing project Intellij
+# Installing project Intellij
 
 1. Clone git project 
 `git clone https://github.com/inakuhn/scalala.git`
